@@ -3,7 +3,7 @@ export const site = {
   name: "Tawakal Econ",
   phone: "+971544908053",
   email: "sales@tawakalecon.com",
-  address: "312 floor 2, Eden Tower, Main Boulevard, Gulberg III, Lahore, Pakistan",
+  address: "Office 1506, Amber Gem Tower, Sheikh Khalifa Street, Ajman, United Arab Emirates",
   facebook: "https://www.facebook.com/share/1MFQyQVmai/?mibextid=wwXIfr",
 };
 
